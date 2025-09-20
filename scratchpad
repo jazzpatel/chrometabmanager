@@ -1,0 +1,11 @@
+   //in the displayTabLinks function, update the HTML structure like this:
+           <span class="tab-title">${tab.title || 'Untitled'}</span>
+            <span class="tab-close" data-tab-id="${tab.id}">×</span>
+          <div class="tab-links" id="tab-${tab.id}-content">
+            <div class="link-item" data-url="${tab.url}" data-group-id="${groupId}">
+              <span class="link-text">${tab.title || 'Untitled'}</span>
+              <span class="link-domain">${domain}</span>
+            </div>
+          </div>
+
+
